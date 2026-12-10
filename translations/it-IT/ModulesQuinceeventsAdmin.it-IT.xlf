@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="it-IT" datatype="plaintext" original="ModulesQuinceeventsAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.events.name">
+        <source>Quince Events</source>
+        <target>Quince Events</target>
+      </trans-unit>
+      <trans-unit id="quince.events.desc">
+        <source>Shop event log and outgoing delivery to external systems (CEP, n8n, Windmill or anything else listening).</source>
+        <target>Registro degli eventi del negozio e invio verso sistemi esterni (CEP, n8n, Windmill o qualsiasi altro sistema in ascolto).</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.events.flash.not_found">
+        <source>That event does not exist.</source>
+        <target>Questo evento non esiste.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token di sicurezza non valido, riprova.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.accepted">
+        <source>The receiving flow accepted the event.</source>
+        <target>Il flusso ricevente ha accettato l'evento.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.not_accepted">
+        <source>The event was not accepted. It stays in the queue, the reason is below.</source>
+        <target>L'evento non è stato accettato. Resta in coda, il motivo è indicato qui sotto.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.saved">
+        <source>Settings saved.</source>
+        <target>Impostazioni salvate.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.bad_url">
+        <source>The address must start with https:// and contain a host name. Nothing was saved.</source>
+        <target>L'indirizzo deve iniziare con https:// e contenere un nome host. Non è stato salvato nulla.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.new_secret">
+        <source>New secret: %secret%. Copy it into the receiving flow now, it will not be shown again.</source>
+        <target>Nuovo segreto: %secret%. Copialo ora nel flusso ricevente, non verrà mostrato di nuovo.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.fill_first">
+        <source>Fill in the address and the secret first.</source>
+        <target>Inserisci prima l'indirizzo e il segreto.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.test_accepted">
+        <source>The receiving flow accepted the test event.</source>
+        <target>Il flusso ricevente ha accettato l'evento di prova.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.flash.test_not_accepted">
+        <source>The test event was not accepted. It waits in the queue, the reason is in the events list.</source>
+        <target>L'evento di prova non è stato accettato. Attende in coda, il motivo è nell'elenco degli eventi.</target>
+      </trans-unit>
+
+      <!-- Stany -->
+      <trans-unit id="quince.events.status.pending">
+        <source>Waiting</source>
+        <target>In attesa</target>
+      </trans-unit>
+      <trans-unit id="quince.events.status.sent">
+        <source>Delivered</source>
+        <target>Consegnato</target>
+      </trans-unit>
+      <trans-unit id="quince.events.status.failed">
+        <source>Failed</source>
+        <target>Non riuscito</target>
+      </trans-unit>
+
+      <!-- Szczegóły zdarzenia -->
+      <trans-unit id="quince.events.events">
+        <source>Events</source>
+        <target>Eventi</target>
+      </trans-unit>
+      <trans-unit id="quince.events.payload">
+        <source>Event payload</source>
+        <target>Contenuto dell'evento</target>
+      </trans-unit>
+      <trans-unit id="quince.events.last_error">
+        <source>Last error</source>
+        <target>Ultimo errore</target>
+      </trans-unit>
+      <trans-unit id="quince.events.information">
+        <source>Information</source>
+        <target>Informazioni</target>
+      </trans-unit>
+      <trans-unit id="quince.events.event_id">
+        <source>Event ID</source>
+        <target>ID evento</target>
+      </trans-unit>
+      <trans-unit id="quince.events.submitted">
+        <source>Submitted</source>
+        <target>Creato</target>
+      </trans-unit>
+      <trans-unit id="quince.events.attempts">
+        <source>Attempts</source>
+        <target>Tentativi</target>
+      </trans-unit>
+      <trans-unit id="quince.events.next_attempt">
+        <source>Next attempt</source>
+        <target>Prossimo tentativo</target>
+      </trans-unit>
+      <trans-unit id="quince.events.retry_now">
+        <source>Retry now</source>
+        <target>Riprova ora</target>
+      </trans-unit>
+
+      <!-- Lista zdarzeń -->
+      <trans-unit id="quince.events.list.intro">
+        <source>Everything the shop has sent to the outside world, and everything still waiting to go.</source>
+        <target>Tutto ciò che il negozio ha inviato all'esterno e tutto ciò che è ancora in attesa di invio.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.waiting">
+        <source>Waiting to send</source>
+        <target>In attesa di invio</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.event_type">
+        <source>Event type</source>
+        <target>Tipo di evento</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.all">
+        <source>All</source>
+        <target>Tutti</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.from">
+        <source>From</source>
+        <target>Da</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.to">
+        <source>To</source>
+        <target>A</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.filter">
+        <source>Filter</source>
+        <target>Filtra</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.clear">
+        <source>Clear</source>
+        <target>Cancella</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.type">
+        <source>Type</source>
+        <target>Tipo</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.details">
+        <source>Details</source>
+        <target>Dettagli</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.retry">
+        <source>Retry</source>
+        <target>Riprova</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Pagina %page% di %pages%, voci: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.events.list.empty">
+        <source>Nothing matches these filters.</source>
+        <target>Nessun risultato per questi filtri.</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.events.save">
+        <source>Save changes</source>
+        <target>Salva modifiche</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.title">
+        <source>Where the shop sends what happens</source>
+        <target>Dove il negozio invia ciò che succede</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.desc">
+        <source>Every event goes to this address as soon as it happens. On the other side you can put a flow in n8n or Windmill.</source>
+        <target>Ogni evento viene inviato a questo indirizzo non appena si verifica. Dall'altra parte puoi mettere un flusso in n8n o Windmill.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.enabled">
+        <source>Send events</source>
+        <target>Invia eventi</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.address">
+        <source>Address</source>
+        <target>Indirizzo</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.address_hint">
+        <source>The webhook address given to you by n8n, Windmill or whatever waits on the other side.</source>
+        <target>L'indirizzo del webhook che ti ha fornito n8n, Windmill o qualsiasi cosa attenda dall'altra parte.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.secret">
+        <source>Shared secret</source>
+        <target>Segreto condiviso</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.secret_none">
+        <source>Not set yet</source>
+        <target>Non ancora impostato</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.secret_generate">
+        <source>Generate a new secret</source>
+        <target>Genera un nuovo segreto</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.secret_hint">
+        <source>The shop signs every message with it and the receiving side checks the signature.</source>
+        <target>Il negozio firma con esso ogni messaggio e la parte ricevente verifica la firma.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.test_title">
+        <source>Check the connection</source>
+        <target>Verifica la connessione</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.test_desc">
+        <source>Sends one test message and tells you what came back.</source>
+        <target>Invia un messaggio di prova e ti mostra cosa è tornato.</target>
+      </trans-unit>
+      <trans-unit id="quince.events.settings.test_send">
+        <source>Send a test event</source>
+        <target>Invia un evento di prova</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
