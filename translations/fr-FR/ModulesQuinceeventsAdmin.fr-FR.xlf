@@ -219,6 +219,12 @@
         <target>Envoyer un événement de test</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (EventsController::tabs). -->
+      <trans-unit id="quince.events.tab.settings">
+        <source>Settings</source>
+        <target>Paramètres</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

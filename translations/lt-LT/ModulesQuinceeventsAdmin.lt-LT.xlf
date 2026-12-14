@@ -219,6 +219,12 @@
         <target>Siųsti bandomąjį įvykį</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (EventsController::tabs). -->
+      <trans-unit id="quince.events.tab.settings">
+        <source>Settings</source>
+        <target>Nustatymai</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

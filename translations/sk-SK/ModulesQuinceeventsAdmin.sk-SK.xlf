@@ -219,6 +219,12 @@
         <target>Odoslať testovaciu udalosť</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (EventsController::tabs). -->
+      <trans-unit id="quince.events.tab.settings">
+        <source>Settings</source>
+        <target>Nastavenia</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

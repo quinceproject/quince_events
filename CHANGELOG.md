@@ -4,6 +4,17 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.8] - 2026-12-14
+
+### Added
+
+- **Latvian and Estonian translations.** The module now ships in Polish and eleven more
+  languages.
+
+### Fixed
+
+- **Settings tab translated.**
+
 ## [0.1.7] - 2026-12-10
 
 ### Added
